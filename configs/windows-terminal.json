@@ -1,0 +1,79 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "newTabMenu": [{ "type": "remainingProfiles" }],
+    "profiles": {
+        "defaults": {
+            "font": {
+                "face": "CaskaydiaCove NF",
+                "size": 11,
+                "weight": "normal"
+            },
+            "colorScheme": "Catppuccin Mocha",
+            "cursorShape": "filledBox",
+            "antialiasingMode": "cleartype",
+            "scrollbarState": "hidden",
+            "bellStyle": "none",
+            "padding": "14",
+            "opacity": 94,
+            "useAcrylic": true
+        },
+        "list": [
+            {
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "source": "Windows.Terminal.PowershellCore",
+                "tabTitle": "pwsh",
+                "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell",
+                "tabTitle": "ps5",
+                "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt",
+                "tabTitle": "cmd",
+                "startingDirectory": "%USERPROFILE%"
+            }
+        ]
+    },
+    "schemes": [
+        {
+            "name": "Catppuccin Mocha",
+            "background": "#1E1E2E",
+            "foreground": "#CDD6F4",
+            "cursorColor": "#F5E0DC",
+            "selectionBackground": "#45475A",
+            "black": "#45475A",
+            "brightBlack": "#585B70",
+            "red": "#F38BA8",
+            "brightRed": "#F38BA8",
+            "green": "#A6E3A1",
+            "brightGreen": "#A6E3A1",
+            "yellow": "#F9E2AF",
+            "brightYellow": "#F9E2AF",
+            "blue": "#89B4FA",
+            "brightBlue": "#89B4FA",
+            "purple": "#CBA6F7",
+            "brightPurple": "#CBA6F7",
+            "cyan": "#89DCEB",
+            "brightCyan": "#89DCEB",
+            "white": "#BAC2DE",
+            "brightWhite": "#A6ADC8"
+        }
+    ],
+    "themes": [],
+    "tabWidthMode": "equal",
+    "windowingBehavior": "useAnyExisting"
+}

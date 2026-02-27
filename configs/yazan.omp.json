@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "secondary_prompt": {
+    "template": "  \u2506 ",
+    "foreground": "#585B70",
+    "background": "transparent"
+  },
+  "transient_prompt": {
+    "template": "<#585B70>\u276f</> ",
+    "foreground": "#CBA6F7",
+    "background": "transparent"
+  },
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#585B70",
+          "template": "\u256d\u2500",
+          "properties": { "cache_duration": "none" }
+        },
+        {
+          "type": "os",
+          "style": "plain",
+          "foreground": "#89B4FA",
+          "template": "  ",
+          "properties": { "cache_duration": "none" }
+        },
+        {
+          "type": "path",
+          "style": "plain",
+          "foreground": "#CDD6F4",
+          "template": "{{ .Path }}",
+          "properties": {
+            "cache_duration": "none",
+            "style": "agnoster_short",
+            "max_depth": 4,
+            "folder_separator_icon": "<#585B70> / </>",
+            "home_icon": "~"
+          }
+        },
+        {
+          "type": "git",
+          "style": "plain",
+          "foreground": "#CBA6F7",
+          "template": "<#585B70>  on </><#CBA6F7>{{ .HEAD }}</>{{ if .Working.Changed }}<#F9E2AF> \u25cf{{ .Working.String }}</>{{ end }}{{ if .Staging.Changed }}<#F38BA8> +{{ .Staging.String }}</>{{ end }}{{ if gt .Ahead 0 }}<#A6E3A1> \u2191{{ .Ahead }}</>{{ end }}{{ if gt .Behind 0 }}<#F38BA8> \u2193{{ .Behind }}</>{{ end }}",
+          "properties": {
+            "cache_duration": "none",
+            "fetch_status": true,
+            "fetch_upstream_icon": true,
+            "branch_icon": " ",
+            "commit_icon": "@"
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "right",
+      "segments": [
+        {
+          "type": "node",
+          "style": "plain",
+          "foreground": "#A6E3A1",
+          "template": "\u2b21 {{ .Full }}  ",
+          "properties": { "cache_duration": "none", "display_mode": "files" }
+        },
+        {
+          "type": "python",
+          "style": "plain",
+          "foreground": "#F9E2AF",
+          "template": " {{ .Full }}  ",
+          "properties": { "cache_duration": "none", "display_mode": "files" }
+        },
+        {
+          "type": "dotnet",
+          "style": "plain",
+          "foreground": "#CBA6F7",
+          "template": " {{ .Full }}  ",
+          "properties": { "cache_duration": "none", "display_mode": "files" }
+        },
+        {
+          "type": "time",
+          "style": "plain",
+          "foreground": "#585B70",
+          "template": "\u2299 {{ .CurrentDate | date .Format }}  ",
+          "properties": { "cache_duration": "none", "time_format": "15:04" }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#585B70",
+          "template": "\u2570\u2500 ",
+          "properties": { "cache_duration": "none" }
+        },
+        {
+          "type": "status",
+          "style": "plain",
+          "foreground": "#CBA6F7",
+          "foreground_templates": [
+            "{{ if gt .Code 0 }}#F38BA8{{ end }}"
+          ],
+          "template": "\u276f ",
+          "properties": { "always_enabled": true, "cache_duration": "none" }
+        }
+      ]
+    }
+  ],
+  "version": 3
+}
