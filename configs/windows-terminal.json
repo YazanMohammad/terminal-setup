@@ -27,7 +27,9 @@
                 "hidden": false,
                 "name": "PowerShell",
                 "source": "Windows.Terminal.PowershellCore",
+                "icon": "ms-appx:///ProfileIcons/{574e775e-4f2a-5b96-ac1e-a2962a402336}.png",
                 "tabTitle": "pwsh",
+                "tabColor": "#89B4FA",
                 "startingDirectory": "%USERPROFILE%"
             },
             {
@@ -35,7 +37,9 @@
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
                 "hidden": false,
                 "name": "Windows PowerShell",
+                "icon": "ms-appx:///ProfileIcons/{61c54bbd-c2c6-5271-96e7-009a87ff44bf}.png",
                 "tabTitle": "ps5",
+                "tabColor": "#CBA6F7",
                 "startingDirectory": "%USERPROFILE%"
             },
             {
@@ -43,7 +47,9 @@
                 "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
                 "hidden": false,
                 "name": "Command Prompt",
+                "icon": "ms-appx:///ProfileIcons/{0caa0dad-35be-5f56-a8ff-afceeeaa6101}.png",
                 "tabTitle": "cmd",
+                "tabColor": "#A6E3A1",
                 "startingDirectory": "%USERPROFILE%"
             }
         ]
