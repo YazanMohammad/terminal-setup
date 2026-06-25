@@ -52,7 +52,7 @@ cd terminal-setup
 ### WSL / Linux
 
 ```bash
-git clone https://github.com/<your-username>/terminal-setup
+git clone https://github.com/YazanMohammad/terminal-setup.git
 cd terminal-setup
 bash setup.sh
 ```
