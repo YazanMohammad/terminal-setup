@@ -35,7 +35,7 @@ A beautiful, productive terminal environment for Windows (PowerShell + CMD) and 
 ### Windows (PowerShell 5+ or 7)
 
 ```powershell
-git clone https://github.com/<your-username>/terminal-setup
+git clone https://github.com/YazanMohammad/terminal-setup
 cd terminal-setup
 .\setup.ps1
 ```
